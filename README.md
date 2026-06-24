@@ -1,0 +1,2 @@
+# freediamonepep
+🚀 Deployed via VercelBot
